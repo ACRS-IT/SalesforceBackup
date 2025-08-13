@@ -1,0 +1,29 @@
+-- Class Roster
+ 
+Select ID, name, RecordTypeId, Date_Enrolled__c,End_Date__c,ESL_Level__c, Exit_Reason__c, Instructional_Hours__c, Last_Attended_Date__c, Mid_term_Date__c, Narrative__c, Notes__c, Number_of_Days_Since_Attended__c, Other_Exit_Reason__c, Passed_Exam__c, Program_Enrollment__c, Quarter_Enrolled__c, Start_Date__c,Status__c, Unexcused_Absences__c
+ 
+-- Class
+ 
+Select ID, name, RecordTypeId, Class_Location__c, Current_Enrollment__c, Description__c, End_Date__c, End_Time__c, Facilitator__c, Level__c,Location2__c, Location__c, Location_School__c, Maximum_Enrollment__c, Minimum_Enrollment__c, Other_Facilitator__c, Other_Location__c, Primary_Instructor__c, Primary_Staff__c, Quarter__c, Secondary_Instructor__c, Secondary_Staff__c,Sponsoring_Location__c, Staff__c, Staff1__c, Staff2__c, Staff3__c, Staff4__c, Start_Date__c, Start_Time__c, Status__c, Supervisor__c, Type__c, Volunteer__c, Waitlist__c
+ 
+-- Class Session
+ 
+Select ID, name, RecordTypeId, Class__c, Date__c, Description__c, End_Time__c, Field_Trip__c, Guest_Speaker_s__c, Includes_Stipend__c, Location__c, Other_Topic__c, PC1A_Activity__c, PC1B_Activity__c, Permission_Slip_Required__c, Primary_Staff__c, Secondary_Staff__c, Start_Time__c, Stipend_Amount__c, Survey_Required__c, Topic__c, Total_Hours__c
+
+-- Event participant https://acrs.lightning.force.com/lightning/setup/ObjectManager/01I3i000000ii8b/FieldsAndRelationships/view
+
+Select ID, Name, Birdseye_Event__c, Contact_Type__c, Group_Note__c, Participant__c, Personal_Note__c, RecordTypeId;
+
+
+-- Birdseye event https://acrs.lightning.force.com/lightning/setup/ObjectManager/01I3i000000ii8P/FieldsAndRelationships/view
+
+Select ID, of_Non_Clients_Attended__c, Additional_Staff__c, Name, Came_to_Office__c, Community_Partner__c, CreatedById, Curriculum__c, Curriculum_Used__c, Date__c, Description__c, Distributed_Items__c, Duration__c, End_Time__c, ESL_Assignment__c, Event_Type__c, External_Contact__c, Flyers_Distributed__c, Intakes__c, Internal_Contact_1__c, Internal_Contact_2__c, Internal_Contact_3__c, Internal_Contact_4__c, LastModifiedById, Location__c, Max_Attendance__c, Min_Attendance__c, Notes__c, Number_Attended__c, Number_Non_clients_Attended__c, Other_Distributed__c, Other_Topics_Covered__c, Other_Type__c, Other_Type_of_Activity__c, Other_Type_of_Engagement__c, Outreach_Organizer__c, OwnerId, Partner_Association__c, Primary_Internal_Contact__c, Proc_Code_Category__c, Program__c, RecordTypeId, Recruitment_Efforts__c, Secondary_Internal_Contact__c, Service_Provded2__c, Service_Provided1__c, Service_Provided3__c, Staff__c, Start_Time__c, Teacher__c, Topics_Covered__c, Total_Applications_Completed__c, Total_Participants__c, Type__c, Type_of_Activity__c, Type_of_Engagement__c, Units_of_Service__c
+
+
+-- Session assistant 
+
+Select Id, IsDeleted, Name, RecordTypeId, CreatedDate, CreatedById, LastModifiedDate, LastModifiedById, SystemModstamp, LastViewedDate, LastReferencedDate, UserRecordAccessId, Class_Session__c, Staff__c, Type__c, Volunteer__c
+
+
+
+
